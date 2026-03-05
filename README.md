@@ -1,16 +1,19 @@
 ## Hi there 👋
+My name is Curtis, a recent Epidemiology and Biostatistics MSc graduate from Canada
 
-<!--
-**19CJ2000/19CJ2000** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+--- 
+# Work Highlights: 
+   * Sperm motility project: conduting mixed effects models for flagellar motility data
+   * Dose-response project: using MCP-Mod for optimal dose-finding of CDISC Simulated Data
+   * Stem cell induced TMA project: competing risk survivial analyses with survivial random forests
+---
+# Languages & Tools Used:
+   * R (RStudio) + R Shiny + Quarto/RMarkdown
+   * Python (VS Code)
+   * SQL (PostgreSQL)
+   * SAS
+---
+# Fun Facts:
+   * I have 2 dogs
+   * Game of Thrones is my favourite show 
+   * Hobbies: Building things, camping, gym 
