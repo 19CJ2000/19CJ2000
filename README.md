@@ -1,13 +1,13 @@
-**Hi there 👋**
+**Hey everyone 👋**
 
-My name is Curtis, a recent Epidemiology and Biostatistics MSc graduate from Canada.
+My name is Curtis, a soon-to-be Epidemiology and Biostatistics MSc grad from Canada.
 
 ---
 
 **Recent Work Highlights**
-   * Molecular Bio project: conduting mixed effects models for flagellar motility data
-   * Pharmaceutical project: using MCP-Mod for optimal dose-finding of CDISC Simulated Data
-   * Stem Cell project: competing risk survivial analyses with survivial random
+   * Graduate Research Assistant: leading the analysis of the UWaterloo System Design Engineering lab's clustered flagellar motility data project
+   * Dose-Finding Project: using MCP-Mod for optimal dose-finding of CDISC simulated data
+   * Transplant-Induced TMA Project: competing risk survivial analyses with survival random forests
      
 ---
 
